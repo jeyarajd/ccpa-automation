@@ -4,4 +4,4 @@
 __pycache__/
 .pytest_cache/
 .idea/
-.test-results/
+test-results/
