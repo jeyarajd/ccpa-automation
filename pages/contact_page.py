@@ -27,6 +27,7 @@ class ContactPage():
         self.last_name.fill(last_name)
         self.email.fill(email)
         self.phone_no.fill(phone_no)
+        return self
 
     def click_continue_button(self):
         self.continue_button.click()
