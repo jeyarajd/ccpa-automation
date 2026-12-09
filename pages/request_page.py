@@ -24,8 +24,8 @@ class RequestPage:
         return self
 
     def resend_code(self):
-        with self.page.expect_response("**/api/practice/send") as response_info:
-            self.page.get_by_role("button", name="Resend code").click()
+        with self.page.expect_response("**/api/practice/send"):
+            self.resend_code_button.click()
         return self
 
     def verify_code(self, code):
